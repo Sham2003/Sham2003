@@ -4,7 +4,7 @@
 
 <p align="left"> <img src="https://komarev.com/ghpvc/?username=sham2003&label=Profile%20views&color=0e75b6&style=flat" alt="sham2003" /> </p>
 
-<p align="left"> <a href="https://github.com/ryo-ma/github-profile-trophy"><img src="https://github-profile-trophy.vercel.app/?username=sham2003" alt="sham2003" /></a> </p>
+<p align="left"> <a href="https://github.com/Sham2003"><img src="https://trophy.ryglcloud.net/?username=Sham2003&theme=dracula" alt="sham2003" /></a> </p>
 
 - 🌱 I’m currently learning **Kotlin , Rust**
 
