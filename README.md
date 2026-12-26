@@ -1,13 +1,14 @@
 <h1 align="center">Hi 👋, I'm Sham S</h1>
 <h3 align="center">A passionate coder</h3>
+<h3 align="center">Software Engineer</h3>
 
 <p align="left"> <img src="https://komarev.com/ghpvc/?username=sham2003&label=Profile%20views&color=0e75b6&style=flat" alt="sham2003" /> </p>
 
 <p align="left"> <a href="https://github.com/ryo-ma/github-profile-trophy"><img src="https://github-profile-trophy.vercel.app/?username=sham2003" alt="sham2003" /></a> </p>
 
-- 🌱 I’m currently learning **Flutter , React Native**
+- 🌱 I’m currently learning **Kotlin , Rust**
 
-- 💬 Ask me about **python , node js ....**
+- 💬 Ask me about **Python , Java, Node js ....**
 
 - 📫 How to reach me **shamsivakumar2003@gmail.com**
 
